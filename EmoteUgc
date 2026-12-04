@@ -773,6 +773,7 @@ local animations = {
     {name = "CandyLand", id = 88165739277753, speed = 1, timepos = 0},
     {name = "6LittleEggs", id = 87145544419394, speed = 1, timepos = 0},
     {name = "Tecktonik", id = 133778434044178, speed = 1, timepos = 0},
+    {name = "ShakyShaky", id = 94081152467243, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
