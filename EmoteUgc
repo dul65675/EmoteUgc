@@ -359,7 +359,7 @@ local animations = {
     {name = "LetsGroove", id = 95636653691213, speed = 1, timepos = 0},
     {name = "OnionBestVer", id = 126282893295088, speed = 1, timepos = 0},
     {name = "Clapping", id = 88934749396068, speed = 1, timepos = 0},
-    {name = "SniffingAss", id = 82686542709410, speed = 0.4, timepos = 0},
+    {name = "Skibidi", id = 93589735739944, speed = 1.5, timepos = 0},
     {name = "TheRobot", id = 114448748404631, speed = 1, timepos = 0},
     {name = "AustralianSquareDance", id = 100357480359966, speed = 1, timepos = 0},
     {name = "BrunoMarsTouch", id = 85009479167779, speed = 1, timepos = 0},
@@ -775,7 +775,6 @@ local animations = {
     {name = "ShakyShaky", id = 94081152467243, speed = 1, timepos = 0},
     {name = "DontStop", id = 107475901233507, speed = 1, timepos = 0},
     {name = "IndianBanger", id = 98621274661025, speed = 1, timepos = 0},
-    {name = "Skibidi", id = 93589735739944, speed = 1.2, timepos = 0},
 }
 
 local activeTracks = {}
