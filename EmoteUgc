@@ -570,7 +570,6 @@ local animations = {
     {name = "Infectious", id = 74206160331691, speed = 1, timepos = 0,},
     {name = "Ma-Ya-Hi", id = 124627193048193, speed = 1, timepos = 0,},
     {name = "Fireball", id = 81711013922363, speed = 1, timepos = 0,},
-    {name = "Skibidi", id = 93589735739944, speed = 1.2, timepos = 0,},
     {name = "BigGuy", id = 94648750036148, speed = 1, timepos = 0,},
     {name = "NeedtBaddieHipBounce", id = 83334210386722, speed = 1, timepos = 0,},
     {name = "DanceAllNight", id = 105525419218793, speed = 1, timepos = 0,},
@@ -776,7 +775,7 @@ local animations = {
     {name = "ShakyShaky", id = 94081152467243, speed = 1, timepos = 0},
     {name = "DontStop", id = 107475901233507, speed = 1, timepos = 0},
     {name = "IndianBanger", id = 98621274661025, speed = 1, timepos = 0},
-    {name = "Skibidi", id = 102836473911083, speed = 1, timepos = 0},
+    {name = "Skibidi", id = 93589735739944, speed = 1.2, timepos = 0},
 }
 
 local activeTracks = {}
