@@ -776,6 +776,7 @@ local animations = {
     {name = "ShakyShaky", id = 94081152467243, speed = 1, timepos = 0},
     {name = "DontStop", id = 107475901233507, speed = 1, timepos = 0},
     {name = "IndianBanger", id = 98621274661025, speed = 1, timepos = 0},
+    {name = "Skibidi", id = 102836473911083, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
