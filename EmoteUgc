@@ -717,7 +717,6 @@ local animations = {
     {name = "NiggaShakeThatBooty", id = 116726213301919, speed = 1, timepos = 0,},
     {name = "TripOut", id = 106226428480041, speed = 1, timepos = 0,},
     {name = "MrBeastDance", id = 137432611170239, speed = 1, timepos = 0,},
-    {name = "ItchyButt", id = 123295758754234, speed = 1, timepos = 0,},
     {name = "RabbitMoves", id = 129860359020615, speed = 1, timepos = 0,},
     {name = "GottaGoPee", id = 114962382354695, speed = 1, timepos = 0,},
     {name = "WeirdAssPoses", id = 96207301237136, speed = 1, timepos = 0,},
