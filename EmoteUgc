@@ -774,6 +774,13 @@ local animations = {
     {name = "ShakyShaky", id = 94081152467243, speed = 1, timepos = 0},
     {name = "DontStop", id = 107475901233507, speed = 1, timepos = 0},
     {name = "IndianBanger", id = 98621274661025, speed = 1, timepos = 0},
+    {name = "SexGroove", id = 136581071925501, speed = 1, timepos = 0},
+    {name = "SexGroove", id = 136581071925501, speed = 1, timepos = 0},
+    {name = "BigBoy", id = 108011250692002, speed = 1, timepos = 0},
+    {name = "Tonight", id = 133067519683862, speed = 1, timepos = 0},
+    {name = "BalenciSex", id = 95497170815184, speed = 1, timepos = 0},
+    {name = "DjadDja", id = 81902773529444, speed = 1, timepos = 0},
+    {name = "WowMercedes", id = 77327022785663, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
