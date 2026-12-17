@@ -775,7 +775,6 @@ local animations = {
     {name = "DontStop", id = 107475901233507, speed = 1, timepos = 0},
     {name = "IndianBanger", id = 98621274661025, speed = 1, timepos = 0},
     {name = "SexGroove", id = 136581071925501, speed = 1, timepos = 0},
-    {name = "SexGroove", id = 136581071925501, speed = 1, timepos = 0},
     {name = "BigBoy", id = 108011250692002, speed = 1, timepos = 0},
     {name = "Tonight", id = 133067519683862, speed = 1, timepos = 0},
     {name = "BalenciSex", id = 95497170815184, speed = 1, timepos = 0},
