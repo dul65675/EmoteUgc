@@ -780,6 +780,9 @@ local animations = {
     {name = "BalenciSex", id = 95497170815184, speed = 1, timepos = 0},
     {name = "DjadDja", id = 81902773529444, speed = 1, timepos = 0},
     {name = "WowMercedes", id = 77327022785663, speed = 1, timepos = 0},
+    {name = "RollWaves", id = 115093486258005, speed = 1, timepos = 0},
+	{name = "CantControl", id = 113552953347762, speed = 1, timepos = 0},
+    {name = "Biltimore", id = 104415085160740, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
