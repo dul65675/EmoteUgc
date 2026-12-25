@@ -173,7 +173,7 @@ local animations = {
     {name = "Caramelldansen v1", id = 104096914538369, speed = 1, timepos = 0},
     {name = "Caramelldansen v2", id = 85104517879369, speed = 1, timepos = 0},
     {name = "Caramelldansen v3", id = 97784883961209, speed = 1, timepos = 0},
-    {name = "subject v3", id = 90524639007908, speed = 1.1, timepos = 0},
+    {name = "subject v3", id = 72910340401474, speed = 1.1, timepos = 0},
     {name = "Heart Left", id = 110936682778213, speed = 0, timepos = 0},
     {name = "Heart Right", id = 84671941093489, speed = 0, timepos = 0},
     {name = "67", id = 115439144505157, speed = 1, timepos = 0},
