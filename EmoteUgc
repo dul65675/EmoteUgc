@@ -786,6 +786,7 @@ local animations = {
 	{name = "DanceAllNight", id = 102998462448180, speed = 1, timepos = 0},
 	{name = "RandyMarsh", id = 121808685585078, speed = 1, timepos = 0}, 
 	{name = "CityGroove", id = 136459852271824, speed = 1, timepos = 0},
+	{name = "MakeItJingle", id = 88372174897161, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
