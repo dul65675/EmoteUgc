@@ -687,8 +687,6 @@ local animations = {
     {name = "T-Pose", id = 119143208960203, speed = 1, timepos = 0,},
     {name = "HipHoll", id = 132609888502427, speed = 1, timepos = 0,},
     {name = "WormDick", id = 86242624512288, speed = 1, timepos = 0,},
-    {name = "PoleDanceStart", id = 104824073304788, speed = 1, timepos = 0, duration= 2.1},
-    {name = "PoleDance", id = 104824073304788, speed = 1, timepos = 2, duration= 5.4},
     {name = "WorldCupEverybodyJump", id = 124922199557091, speed = 1, timepos = 0,},
     {name = "Xanadu", id = 135898950618247, speed = 1, timepos = 0,},
     {name = "WallSex", id = 91694583784966, speed = 1, timepos = 0,},
@@ -738,7 +736,6 @@ local animations = {
     {name = "BBoomBass", id = 138146795333901, speed = 1, timepos = 0,},
     {name = "PegadaBruta", id = 71671136728782, speed = 1, timepos = 0,},
     {name = "GettingSassy", id = 102461467803908, speed = 1, timepos = 0,},
-    {name = "NorthPoleHero", id = 140549919949133, speed = 1, timepos = 0,},
     {name = "KingNas", id = 111547449908469, speed = 1, timepos = 0,},
     {name = "OnTheMove", id = 127907497225240, speed = 1, timepos = 0,},
     {name = "SexMoves", id = 125600739904798, speed = 1, timepos = 0,},
@@ -789,6 +786,7 @@ local animations = {
 	{name = "MakeItJingle", id = 88372174897161, speed = 1, timepos = 2, duration= 2},
 	{name = "SheBuggin", id = 75722234900800, speed = 1, timepos = 0},
 	{name = "NeedyComeHere", id = 111190609225159, speed = 1, timepos = 0},
+	{name = "NorthPole", id = 136335010899657, speed = 1, timepos = 0},
 }
 
 local activeTracks = {}
